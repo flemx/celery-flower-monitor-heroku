@@ -1,1 +1,1 @@
-web: flower --port=$PORT --broker=$REDIS_URL --persistent=true --basic_auth=$FLOWER_BASIC_AUTH
+web: celery --broker=$BROKER_URL flower --basic_auth=$FLOWER_BASIC_AUTH --db=flower.db
