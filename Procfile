@@ -1,1 +1,1 @@
-web: celery --broker=$BROKER_URL --broker_use_ssl='{"ssl_cert_reqs": 0}' flower --basic_auth=$FLOWER_BASIC_AUTH --db=flower.db
+web: celery --broker=$BROKER_URL flower --basic_auth=$FLOWER_BASIC_AUTH --db=flower.db
