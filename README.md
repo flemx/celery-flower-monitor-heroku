@@ -9,7 +9,7 @@ This project template/guide helps you to bootstrap the process and creates a sim
 
 Clone the repo:
 
-    git clone https://github.com/iyanuashiri/celeroku.git
+    git clone https://git.soma.salesforce.com/dfleminks/agentforce-mindstream-flower
 
 Create an Heroku app:
 
@@ -22,15 +22,7 @@ Configure the app by providing your broker url (RabbitMQ, Redis, what have you) 
 
 Push to heroku:
 
-    git push heroku master
+    git push heroku main
 
 Now visit the app. It will ask for a username and a password which you defined above.
 
-
-Deploy flower to heroku button.
-
-[![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
-
-
-
-PS: This is a working version and one click deploy of https://github.com/jorilallo/celery-flower-heroku
