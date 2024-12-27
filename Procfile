@@ -1,1 +1,1 @@
-web: celery --broker=rediss://:password@host:port flower --basic_auth=$FLOWER_BASIC_AUTH --db=flower.db --broker-transport-options='{"ssl_cert_reqs": None}'
+web: celery --broker=rediss://:password@host:port flower --basic_auth=$FLOWER_BASIC_AUTH --db=flower.db --broker-transport-options='{"ssl_cert_reqs": None, "ssl_ca_certs": None}'
