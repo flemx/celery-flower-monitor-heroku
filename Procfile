@@ -1,1 +1,1 @@
-web: REDIS_BACKEND_USE_SSL=True BROKER_USE_SSL='{"ssl_cert_reqs":null,"ssl_ca_certs":null,"ssl_certfile":null,"ssl_keyfile":null}' celery --broker=$BROKER_URL flower --basic_auth=$FLOWER_BASIC_AUTH --db=flower.db --broker-transport-options='{"visibility_timeout":3600,"socket_timeout":30,"socket_connect_timeout":30,"socket_keepalive":true,"retry_on_timeout":true}'
+web: flower --port=$PORT --broker=$BROKER_URL --persistent=true --basic_auth=$FLOWER_BASIC_AUTH
