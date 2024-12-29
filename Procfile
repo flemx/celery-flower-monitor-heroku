@@ -1,1 +1,1 @@
-web: python --version && flower --port=$PORT --broker=$BROKER_URL --persistent=true --basic_auth=$FLOWER_BASIC_AUTH
+web: celery -A celery_config flower --basic-auth=$FLOWER_BASIC_AUTH
