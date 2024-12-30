@@ -1,1 +1,1 @@
-web: celery -A celery_config flower --basic-auth=$FLOWER_BASIC_AUTH
+web: celery -A celery_config flower --port=$PORT --basic-auth=$FLOWER_BASIC_AUTH
