@@ -9,7 +9,7 @@ This project template/guide helps you to bootstrap the process and creates a sim
 
 Clone the repo:
 
-    git clone https://git.soma.salesforce.com/dfleminks/agentforce-mindstream-flower
+    git clone https://github.com/flemx/celery-flower-monitor-heroku
 
 Create an Heroku app:
 
